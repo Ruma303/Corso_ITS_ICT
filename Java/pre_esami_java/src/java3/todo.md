@@ -1,0 +1,38 @@
+## Argomenti
+
+- [ ] Java
+    - [ ] Design Pattern: 
+      - [x] Strategy
+      - [x] Callback
+      - [x] Observer
+      - [x] Factory
+      - [x] Singleton
+      - [ ] Decorator
+      - [ ] MVC
+      - [ ] Builder
+    - [ ] Annotazioni
+    - [ ] Reflection
+    - [ ] Codice concorrente / multi-threading, synchronized
+- [ ] Maven:
+    - [x] pom.xml
+    - [ ] dependency (plugin)
+    - [ ] scope
+- [ ] Logging SLF4J e Logback
+- [ ] Testing con JUnit 5
+- [ ] Debugger da IntelliJ
+- [ ] Spring Boot (Concetti principali)
+    - [ ] IoC (Inversion of Control) e ApplicationContext
+    - [ ] DI (Dependency Injection)
+    - [ ] Bean e ciclo di vita
+    - [ ] Annotazioni come @Component, @Autowired e molte altre
+- [ ] JDBC (libreria per connettersi al database)
+    - [ ] Operazioni CRUD
+    - [ ] Query SQL e semplice Join
+    - [ ] Classi specifiche di SQLException
+    - [ ] Transazioni
+- [ ] JSON
+    - [ ] Jackson (libreria di serializzazione e deserializzazione Java <-> JSON)
+    - [ ] struttura e mapping su oggetti Java
+- [ ] REST Controller con richieste e risposte HTTP
+    - [ ] Header
+    - [ ] Payload in JSON

@@ -1,0 +1,11 @@
+[ {
+  "codice" : "P01",
+  "prezzo" : 29.5,
+  "quantita" : 2,
+  "nome_prodotto" : "Mouse wireless"
+}, {
+  "codice" : "P02",
+  "prezzo" : 89.9,
+  "quantita" : 1,
+  "nome_prodotto" : "Tastiera"
+} ]

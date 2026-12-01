@@ -1,0 +1,3 @@
+CREATE DOMAIN NOME {
+    value CHECK(VARCHAR < 200)
+}

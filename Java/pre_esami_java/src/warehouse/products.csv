@@ -1,0 +1,21 @@
+codice,prezzo,descrizione,disponibile,pesoKg
+P001,49.99,Mouse Wireless Ergonomico,,0.12
+P002,19.9,E-book Programmazione Java,True,
+P003,129.0,Tastiera Meccanica RGB,,0.85
+P004,59.0,Corso Video Spring Boot,True,
+P005,299.99,Monitor IPS 24 pollici,,3.4
+P006,14.5,Licenza Antivirus Annuale,False,
+P007,89.5,Cuffie Bluetooth ANC,,0.28
+P008,9.99,Template Sito Web HTML5,True,
+P009,45.0,Zaino Porta PC 15.6,,0.75
+P010,120.0,Suite Software Ufficio,True,
+P011,75.0,Hard Disk Esterno 2TB,,0.22
+P012,29.99,Abbonamento Cloud 1TB,True,
+P013,18.0,Tappetino Mouse XXL,,0.4
+P014,39.0,Pacchetto Icone Vettoriali,False,
+P015,159.0,Sedia da Scrivania,,11.5
+P016,24.9,Guida Completa Docker,True,
+P017,34.99,Webcam Full HD 1080p,,0.18
+P018,79.0,Plugin Audio Mastering,True,
+P019,64.9,Hub USB-C 7 in 1,,0.15
+P020,12.0,Set Font Tipografici Pro,False,
